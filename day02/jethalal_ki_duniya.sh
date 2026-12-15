@@ -20,3 +20,6 @@ read username
 
 echo "you entered $username"
 
+echo "you entered $0 , $1 and $2"
+
+
